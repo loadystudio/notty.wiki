@@ -1,1 +1,0 @@
-Notty is very simple. It seems to me that it will not be difficult for you to understand the program interface if you have already dealt with any other code editor, and even a pancake with a standard notepad in Windows.
